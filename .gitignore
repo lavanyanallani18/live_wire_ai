@@ -1,35 +1,24 @@
-# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Virtual environment
-venv/
-.env/
-.venv/
-ENV/
-live_wire_venv
-# Audio output files
-*.wav
-
-# OS / Editor specific
+*.egg-info/
+*.ipynb_checkpoints/
 .DS_Store
-Thumbs.db
-.vscode/
-.idea/
 
-# Log / temp files
+# Environments
+.venv/
+venv/
+env/
+ENV/
+live_wire_venv/
+
+# Artifacts & large assets
+build/
+dist/
 *.log
-*.tmp
-*.bak
-
-# Python notebook checkpoints
-.ipynb_checkpoints/
-
-# VSCode settings (optional)
-.vscode/
-
-# FFmpeg output
-*.mp4
-*.mkv
-*.webm
+data/
+datasets/
+models/
+checkpoints/
+*.pt
+*.pth
+*.onnx
