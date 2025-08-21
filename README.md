@@ -35,10 +35,4 @@ This tool captures audio from both the microphone and the system at the same tim
 * **`system.wav`** – raw system audio capture
 * **`merged.wav`** – final merged stereo output
 
-## 📦 Requirements
-
-* `sounddevice`
-* `numpy`
-* `ffmpeg-python`
-* [FFmpeg](https://ffmpeg.org/download.html) installed and accessible in your system PATH
 
