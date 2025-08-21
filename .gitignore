@@ -22,3 +22,10 @@ checkpoints/
 *.pt
 *.pth
 *.onnx
+
+# Python
+live_wire_venv/
+venv/
+.env
+__pycache__/
+*.pyc
